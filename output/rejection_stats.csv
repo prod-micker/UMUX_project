@@ -1,0 +1,6 @@
+reject_reason,rows,share_pct
+score_not_numeric,71,4.55
+duplicate_response_id,60,3.85
+score_out_of_range,43,2.76
+date_in_future,15,0.96
+unparseable_date,7,0.45

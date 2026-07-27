@@ -1,0 +1,197 @@
+response_id,submitted_at,product,product_version,platform,country,user_segment,score1,score2,source_file,reject_reason
+R1342,2024-04-12 03:36:49,Onboarding,1.3,Web,ru,returning ,2.0,2.0,raw_responses.csv,duplicate_response_id
+R1358,2024-09-21 23:51:35,payments,1.3,,BY,,3.0,4.0,raw_responses.csv,duplicate_response_id
+R1351,2025-02-23 16:01:55,Onboarding,1.3,web,KZ,,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1829,2024-10-06 12:01:11,profile,2.1,Android,BY,,3.0,4.0,raw_responses.csv,duplicate_response_id
+R2471,2025-06-05 13:41:55,onboarding,1.3,Android,GE,returning ,1.0,2.0,raw_responses.csv,duplicate_response_id
+R1571,2025-05-13 03:37:38,Serch,1.3,Web,GE,new,5.0,5.0,raw_responses.csv,duplicate_response_id
+R2387,2024-02-11 08:47:48,Serch,2.0,,RU,power,2.0,3.0,raw_responses.csv,duplicate_response_id
+R2240,2025-06-30 22:01:28,Serch,1.2,,RU,power,4.0,3.0,raw_responses.csv,duplicate_response_id
+R1276,2024-04-05 12:32:47,profile,1.2,,BY,New,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1666,2024-08-20 09:08:13,checkout,1.3,iOS,AM,,5.0,5.0,raw_responses.csv,duplicate_response_id
+R2083,2024-04-19 14:26:52,profile,2.0,Android,RU,power,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1270,2024-04-14 23:53:41,checkout,2.1,Web,ru,new,1.0,2.0,raw_responses.csv,duplicate_response_id
+R1752,2025-05-20 09:15:13,PROFILE,1.2,iOS,RU,power,5.0,3.0,raw_responses.csv,duplicate_response_id
+R1827,2025-01-21 18:10:59,profile,1.3,Web,GE,new,4.0,4.0,raw_responses.csv,duplicate_response_id
+R2051,2025-06-27 14:22:16,Checkout,2.1,ANDROID,RU,power,4.0,4.0,raw_responses.csv,duplicate_response_id
+R1514,2025-03-28 19:09:28,Search,1.3,Android,KZ,,5.0,4.0,raw_responses.csv,duplicate_response_id
+R2033,2025-06-27 11:25:01,Profile,2.0,Android,ru,power,2.0,2.0,raw_responses.csv,duplicate_response_id
+R1955,2024-10-25 01:40:09,CHECKOUT,1.3,Android,BY,,5.0,,raw_responses.csv,duplicate_response_id
+R1225,2024-08-10 15:13:55,CHECKOUT,1.3,Web,RU,returning,5.0,4.0,raw_responses.csv,duplicate_response_id
+R1495,2024-04-08 16:42:04,Search,2.0,Android,KZ,,-1.0,3.0,raw_responses.csv,duplicate_response_id
+R1557,2024-02-08 06:58:05,ONBOARDING,2.0,ANDROID,RU,,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1001,2024-01-28 17:12:45,Check out,1.2,web,KZ,New,5.0,5.0,raw_responses.csv,duplicate_response_id
+R2325,2025-06-02 22:41:35,CHECKOUT,1.2,ANDROID,GE,returning,4.0,5.0,raw_responses.csv,duplicate_response_id
+R2025,2024-06-13 05:19:00,Profile,2.0,,GE,,3.0,3.0,raw_responses.csv,duplicate_response_id
+R2092,2025-03-20 16:51:50,Profile,2.0,iOS,GE,new,4.0,5.0,raw_responses.csv,duplicate_response_id
+R2454,2024-12-25 21:31:01, Checkout ,2.1,iOS,AM,,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1947,2025-01-05 23:49:37,Payment,1.3,Android,,power,2.0,4.0,raw_responses.csv,duplicate_response_id
+R2175,2024-08-09 08:11:16,Search,1.3,Android,ru,returning ,5.0,5.0,raw_responses.csv,duplicate_response_id
+R1960,2025-05-22 05:29:11,Profile,2.0,Android,GE,New,4.0,4.0,raw_responses.csv,duplicate_response_id
+R1319,2024-02-27 07:36:54,ONBOARDING,2.0,Web,ru,,1.0,1.0,raw_responses.csv,duplicate_response_id
+R1017,2024-03-01 07:04:57,Payments,1.3,Web,RU,returning ,5.0,4.0,raw_responses.csv,duplicate_response_id
+R2182,2024-01-11 06:28:23,onboarding,2.1,iOS,GE,power,1.0,3.0,raw_responses.csv,duplicate_response_id
+R2108,2025-01-10 17:18:55,search,1.3,ANDROID,BY,power,3.0,4.0,raw_responses.csv,duplicate_response_id
+R1772,2025-03-26 22:59:31,PROFILE,2.0,web,ru,returning,2.0,2.0,raw_responses.csv,duplicate_response_id
+R2075,2024-05-08 12:42:00,ONBOARDING,2.0,ANDROID,AM,,5.0,4.0,raw_responses.csv,duplicate_response_id
+R1116,2024-11-28 12:38:33,Payment,1.3,web,GE,returning ,4.0,4.0,raw_responses.csv,duplicate_response_id
+R2003,2024-09-22 05:53:03,Profile,2.1,web,BY,,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1312,2024-03-27 18:37:16,Profile,2.0,iOS,RU,returning,3.0,2.0,raw_responses.csv,duplicate_response_id
+R1503,2024-09-17 11:28:28,ONBOARDING,1.3,iOS,,new,2.0,3.0,raw_responses.csv,duplicate_response_id
+R2127,2025-06-16 14:20:17,payments,1.2,ANDROID,BY,returning,2.0,2.0,raw_responses.csv,duplicate_response_id
+R1099,2024-08-23 19:51:22,checkout,2.1,,KZ,returning ,5.0,3.0,raw_responses.csv,duplicate_response_id
+R1137,2024-02-12 14:58:51,Check out,2.1,,KZ,power,3.0,4.0,raw_responses.csv,duplicate_response_id
+R2241,2025-06-07 20:41:28,profile,1.2,iOS,RU,returning,3.0,,raw_responses.csv,duplicate_response_id
+R1278,2024-08-04 15:17:20,CHECKOUT,2.1,Web,GE,returning ,4.0,5.0,raw_responses.csv,duplicate_response_id
+R1331,2024-04-05 10:38:39,ONBOARDING,2.1,,RU,New,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1806,2024-12-07 16:50:15,Profile,1.3,ANDROID,GE,New,5.0,4.0,raw_responses.csv,duplicate_response_id
+R2064,2025-04-05 16:11:16,CHECKOUT,2.0,Web,AM,returning ,5.0,,raw_responses.csv,duplicate_response_id
+R1042,2024-05-10 06:26:42,Serch,2.1,,,returning,3.0,4.0,raw_responses.csv,duplicate_response_id
+R1588,2025-04-02 11:51:11,Payment,1.3,,KZ,New,5.0,3.0,raw_responses.csv,duplicate_response_id
+R2310,2024-12-01 00:40:07,Onboardng,1.3,ANDROID,RU,,2.0,,raw_responses.csv,duplicate_response_id
+R1808,2024-03-08 03:43:03,PROFILE,1.2,iOS,BY,,4.0,5.0,raw_responses.csv,duplicate_response_id
+R1724,2024-08-23 05:02:30,Onboardng,2.1,Android,,New,3.0,3.0,raw_responses.csv,duplicate_response_id
+R1508,2024-01-12 20:49:40,profile,1.2,iOS,BY,returning ,4.0,4.0,raw_responses.csv,duplicate_response_id
+R1931,2024-08-06 00:47:40,Check out,2.0,web,KZ,power,3.0,4.0,raw_responses.csv,duplicate_response_id
+R1943,2024-02-22 12:26:33,Onboardng,2.1,,,returning,4.0,3.0,raw_responses.csv,duplicate_response_id
+R2247,2025-06-13 12:30:39,payments,1.2,Web,,returning,3.0,4.0,raw_responses.csv,duplicate_response_id
+R1086,2024-05-19 02:17:49,ONBOARDING,2.1,Web,ru,returning ,3.0,4.0,raw_responses.csv,duplicate_response_id
+R2461,2024-04-28 03:10:08,payments,2.1,,GE,returning ,3.0,4.0,raw_responses.csv,duplicate_response_id
+R2487,2024-09-04 14:39:10,checkout,1.2,Android,BY,new,4.0,5.0,raw_responses.csv,duplicate_response_id
+R1382,2025-01-29 04:53:52,Onboarding,2.1,iOS,,returning,2.0,3.0,raw_responses.csv,duplicate_response_id
+R1919,,checkout,2.0,Web,RU,new,3.0,3.0,raw_responses.csv,unparseable_date
+R1150,,ONBOARDING,2.1,iOS,AM,returning ,5.0,,raw_responses.csv,unparseable_date
+R1258,,PROFILE,1.2,iOS,RU,,3.0,,raw_responses.csv,unparseable_date
+R2480,,CHECKOUT,2.0,web,AM,returning ,4.0,4.0,raw_responses.csv,unparseable_date
+R1220,,Payment,2.0,iOS,GE,returning ,3.0,4.0,raw_responses.csv,unparseable_date
+R1305,,payments,2.1,,ru,New,2.0,2.0,raw_responses.csv,unparseable_date
+R1302,,Profile,2.0,Android,RU,New,3.0,3.0,raw_responses.csv,unparseable_date
+R2364,2099-12-31 12:00:00,profile,1.3,,,New,5.0,4.0,raw_responses.csv,date_in_future
+R1668,2099-12-31 12:00:00,Checkout,2.1,iOS,GE,returning,4.0,4.0,raw_responses.csv,date_in_future
+R1431,2099-12-31 12:00:00,Onboarding,2.0,web,,New,1.0,1.0,raw_responses.csv,date_in_future
+R1944,2099-12-31 12:00:00,Onboarding,2.0,Web,BY,power,2.0,2.0,raw_responses.csv,date_in_future
+R1304,2099-12-31 12:00:00,CHECKOUT,1.3,iOS,RU,returning,4.0,4.0,raw_responses.csv,date_in_future
+R1481,2099-12-31 12:00:00,checkout,1.3,,AM,,5.0,5.0,raw_responses.csv,date_in_future
+R1317,2099-12-31 12:00:00,search,2.1,iOS,BY,returning ,2.0,3.0,raw_responses.csv,date_in_future
+R1241,2099-12-31 12:00:00,CHECKOUT,2.0,web,AM,returning,3.0,3.0,raw_responses.csv,date_in_future
+R1492,2099-12-31 12:00:00, Payments,2.0,Web,ru,power,2.0,3.0,raw_responses.csv,date_in_future
+R1075,2099-12-31 12:00:00,Payments,2.1,,KZ,power,2.0,3.0,raw_responses.csv,date_in_future
+R1162,2099-12-31 12:00:00,profile,2.0,ANDROID,ru,returning,4.0,3.0,raw_responses.csv,date_in_future
+R1120,2099-12-31 12:00:00,Payment,2.0,Web,RU,returning ,2.0,1.0,raw_responses.csv,date_in_future
+R2440,2099-12-31 12:00:00,Check out,2.0,web,GE,,4.0,4.0,raw_responses.csv,date_in_future
+R1633,2099-12-31 12:00:00,Payment,1.3,iOS,RU,New,3.0,3.0,raw_responses.csv,date_in_future
+R2203,2099-12-31 12:00:00,onboarding,2.0,Web,AM,New,3.0,3.0,raw_responses.csv,date_in_future
+R1817,2024-08-16 22:14:29,Check out,2.1,Android,KZ,New,4.0,,raw_responses.csv,score_not_numeric
+R1611,2024-01-15 05:40:03,Payment,1.2,iOS,AM,returning ,,4.0,raw_responses.csv,score_not_numeric
+R1766,2025-06-17 10:48:40,search,1.3,iOS,RU,,,5.0,raw_responses.csv,score_not_numeric
+R1291,2025-03-01 13:44:25,Profile,2.0,,GE,returning ,,3.0,raw_responses.csv,score_not_numeric
+R1769,2024-05-23 22:24:33,payments,1.3,iOS,BY,returning ,3.0,,raw_responses.csv,score_not_numeric
+R2459,2024-04-22 21:09:53,Onboarding,1.2,Android,AM,New,,4.0,raw_responses.csv,score_not_numeric
+R1406,2025-06-27 15:35:52,Onboarding,2.0,iOS,,power,2.0,,raw_responses.csv,score_not_numeric
+R1765,2024-12-08 12:46:46,PROFILE,1.3,Android,GE,returning ,4.0,,raw_responses.csv,score_not_numeric
+R1108,2024-08-29 11:06:43,CHECKOUT,2.0,ANDROID,,power,4.0,,raw_responses.csv,score_not_numeric
+R1752,2025-05-20 09:15:13,PROFILE,1.2,iOS,RU,power,,3.0,raw_responses.csv,score_not_numeric
+R1465,2024-03-02 06:52:16, Payments,1.2,,RU,New,,3.0,raw_responses.csv,score_not_numeric
+R1419,2024-07-17 10:31:28,Onboardng,1.2,ANDROID,,power,,3.0,raw_responses.csv,score_not_numeric
+R1159,2025-04-13 01:18:12,Onboarding,1.3,Android,RU,power,,5.0,raw_responses.csv,score_not_numeric
+R1726,2024-10-17 05:53:10,Check out,1.3,Web,GE,,5.0,,raw_responses.csv,score_not_numeric
+R2338,2024-07-18 07:38:49,checkout,1.2,Android,RU,,3.0,,raw_responses.csv,score_not_numeric
+R1618,2024-08-29 06:07:33,Checkout,2.0,ANDROID,BY,,,4.0,raw_responses.csv,score_not_numeric
+R1207,2024-06-12 12:43:32,Onboardng,1.2,,RU,,,2.0,raw_responses.csv,score_not_numeric
+R2307,2024-08-01 23:39:38,Checkout,2.0,iOS,ru,New,,2.0,raw_responses.csv,score_not_numeric
+R2237,2024-07-30 18:29:29,search,1.3,,GE,New,,5.0,raw_responses.csv,score_not_numeric
+R1783,2025-03-23 05:26:01,Check out,2.1,Web,AM,power,,4.0,raw_responses.csv,score_not_numeric
+R1517,2024-01-19 12:37:57,Search,2.1,Web,KZ,new,,1.0,raw_responses.csv,score_not_numeric
+R1811,2024-03-10 18:50:53,payments,1.3,ANDROID,KZ,,3.0,,raw_responses.csv,score_not_numeric
+R1286,2024-05-06 18:46:24,profile,1.3,web,BY,,,5.0,raw_responses.csv,score_not_numeric
+R1721,2024-12-13 14:08:05,Payment,1.3,,GE,New,3.0,,raw_responses.csv,score_not_numeric
+R1791,2024-08-05 18:53:32, search,2.1,iOS,KZ,,,4.0,raw_responses.csv,score_not_numeric
+R2072,2025-04-17 17:11:24, Payments,1.3,iOS,KZ,returning ,,3.0,raw_responses.csv,score_not_numeric
+R1981,2025-05-28 09:45:14,profile,2.1,Android,BY,new,,2.0,raw_responses.csv,score_not_numeric
+R1048,2025-05-31 13:53:58,PROFILE,2.0,web,KZ,,5.0,,raw_responses.csv,score_not_numeric
+R2030,2024-10-14 12:06:37, search,1.3,Android,ru,returning,,5.0,raw_responses.csv,score_not_numeric
+R1678,2024-10-06 20:25:22,profile,2.0,,GE,New,99.0,,raw_responses.csv,score_not_numeric
+R1613,2025-02-15 10:07:43,PROFILE,2.0,ANDROID,KZ,power,4.0,,raw_responses.csv,score_not_numeric
+R1977,2025-03-10 11:03:44,Checkout,1.3,,GE,new,4.0,,raw_responses.csv,score_not_numeric
+R1948,2024-05-03 01:37:58,onboarding,2.1,Android,,New,3.0,,raw_responses.csv,score_not_numeric
+R2228,2025-04-07 21:29:01,payments,2.0,ANDROID,GE,returning,,3.0,raw_responses.csv,score_not_numeric
+R1921,2024-10-15 17:17:38,Profile,1.2,iOS,KZ,power,,3.0,raw_responses.csv,score_not_numeric
+R1267,2025-05-21 13:43:31,ONBOARDING,2.1,,ru,New,,3.0,raw_responses.csv,score_not_numeric
+R1760,2025-03-15 13:58:26, Payments,2.1,ANDROID,ru,,3.0,,raw_responses.csv,score_not_numeric
+R1717,2024-10-24 08:15:39,profile,1.3,Android,BY,returning ,4.0,,raw_responses.csv,score_not_numeric
+R1605,2024-03-23 14:48:49,CHECKOUT,2.0,,KZ,returning,1.0,,raw_responses.csv,score_not_numeric
+R1899,2024-10-25 22:24:03,Payment,2.1,Android,ru,,,2.0,raw_responses.csv,score_not_numeric
+R1844,2024-04-03 09:41:56, Payments,2.1,Web,,,,2.0,raw_responses.csv,score_not_numeric
+R2023,2024-04-19 04:18:16,checkout,1.2,iOS,RU,New,3.0,,raw_responses.csv,score_not_numeric
+R1137,2024-02-12 14:58:51,Check out,2.1,,KZ,power,3.0,,raw_responses.csv,score_not_numeric
+R1032,2024-02-15 00:21:49,checkout,1.2,,BY,returning,3.0,,raw_responses.csv,score_not_numeric
+R1996,2024-02-13 19:41:03,PROFILE,2.1,Android,,,,5.0,raw_responses.csv,score_not_numeric
+R1602,2024-09-29 04:44:21,ONBOARDING,1.2,ANDROID,RU,returning ,5.0,,raw_responses.csv,score_not_numeric
+R2225,2025-04-16 18:26:40,Check out,2.0,Web,GE,New,4.0,,raw_responses.csv,score_not_numeric
+R1138,2025-04-06 03:51:57,Payment,2.1,,RU,returning ,1.0,,raw_responses.csv,score_not_numeric
+R1236,2024-02-02 02:25:24,ONBOARDING,2.0,ANDROID,AM,new,2.0,,raw_responses.csv,score_not_numeric
+R1441,2024-09-16 08:54:34,Serch,2.1,ANDROID,BY,returning ,3.0,,raw_responses.csv,score_not_numeric
+R1341,2024-01-13 22:39:37,PROFILE,2.0,web,RU,New,,3.0,raw_responses.csv,score_not_numeric
+R1396,2025-03-03 21:47:57, search,2.1,web,ru,new,,1.0,raw_responses.csv,score_not_numeric
+R1500,2025-03-01 23:06:49,Onboardng,1.3,,AM,,,1.0,raw_responses.csv,score_not_numeric
+R2329,2024-01-22 19:30:53,ONBOARDING,1.3,web,GE,returning ,4.0,,raw_responses.csv,score_not_numeric
+R1887,2025-05-01 16:26:42,onboarding,2.0,iOS,,,,2.0,raw_responses.csv,score_not_numeric
+R1423,2024-02-01 18:37:25,Check out,1.2,Android,RU,returning ,5.0,,raw_responses.csv,score_not_numeric
+R1301,2025-01-12 06:18:36, search,2.0,,GE,returning,4.0,,raw_responses.csv,score_not_numeric
+R1082,2025-02-27 01:12:33,profile,1.2,ANDROID,ru,New,,3.0,raw_responses.csv,score_not_numeric
+R2129,2024-03-19 11:41:30,PROFILE,2.0,Android,AM,,4.0,,raw_responses.csv,score_not_numeric
+R1074,2024-09-02 05:35:04,onboarding,1.3,iOS,AM,New,,3.0,raw_responses.csv,score_not_numeric
+R2049,2025-01-07 12:28:55,onboarding,1.2,web,KZ,new,4.0,,raw_responses.csv,score_not_numeric
+R1298,2024-01-13 07:02:30,CHECKOUT,1.3,web,KZ,returning,,4.0,raw_responses.csv,score_not_numeric
+R1952,2025-02-11 15:43:34,Check out,1.2,iOS,KZ,New,5.0,,raw_responses.csv,score_not_numeric
+R1502,2025-01-15 13:48:40,Serch,2.0,,BY,returning ,-1.0,,raw_responses.csv,score_not_numeric
+R1033,2024-06-01 17:02:53,profile,2.1,ANDROID,GE,returning,,3.0,raw_responses.csv,score_not_numeric
+R1834,2024-03-28 10:54:12,ONBOARDING,2.1,,AM,returning,3.0,,raw_responses.csv,score_not_numeric
+R2209,2024-07-11 01:13:19,profile,1.2,iOS,BY,New,4.0,,raw_responses.csv,score_not_numeric
+R1997,2025-01-19 05:36:25,Payments,1.2,Android,AM,,3.0,,raw_responses.csv,score_not_numeric
+R1851,2024-05-07 17:47:25,onboarding,1.2,iOS,,,,3.0,raw_responses.csv,score_not_numeric
+R1644,2024-11-20 18:08:28,Onboardng,1.3,Web,KZ,returning,,3.0,raw_responses.csv,score_not_numeric
+R1891,2024-04-28 15:42:34,payments,2.1,Android,KZ,returning,3.0,,raw_responses.csv,score_not_numeric
+R1201,2025-05-22 05:59:47,Onboardng,1.2,iOS,RU,power,0.0,4.0,raw_responses.csv,score_out_of_range
+R1166,2025-01-10 11:24:36,Checkout,1.3,ANDROID,KZ,,-1.0,5.0,raw_responses.csv,score_out_of_range
+R1845,2024-06-28 13:15:11,Serch,2.1,web,AM,,6.0,2.0,raw_responses.csv,score_out_of_range
+R1557,2024-02-08 06:58:05,ONBOARDING,2.0,ANDROID,RU,,3.0,-1.0,raw_responses.csv,score_out_of_range
+R1116,2024-11-28 12:38:33,Payment,1.3,web,GE,returning ,4.0,7.0,raw_responses.csv,score_out_of_range
+R2042,2025-03-22 07:10:05,checkout,1.3,,ru,power,5.0,6.0,raw_responses.csv,score_out_of_range
+R1527,2024-05-14 05:01:48,PROFILE,2.0,ANDROID,BY,returning ,0.0,4.0,raw_responses.csv,score_out_of_range
+R1888,2024-11-29 21:28:14,Serch,1.2,web,,returning ,7.0,2.0,raw_responses.csv,score_out_of_range
+R2136,2025-06-05 02:09:57,Onboarding,1.3,ANDROID,GE,power,6.0,2.0,raw_responses.csv,score_out_of_range
+R1989,2024-03-21 20:05:45,checkout,2.0,Android,ru,,-1.0,5.0,raw_responses.csv,score_out_of_range
+R1892,2024-06-13 10:57:24,CHECKOUT,1.2,Android,,power,3.0,-1.0,raw_responses.csv,score_out_of_range
+R1457,2024-02-13 15:23:39,profile,1.2,web,GE,,0.0,3.0,raw_responses.csv,score_out_of_range
+R1950,2024-09-15 17:22:57,CHECKOUT,1.3,web,,,5.0,7.0,raw_responses.csv,score_out_of_range
+R1818,2024-01-07 11:00:04, search,2.1,iOS,GE,new,4.0,0.0,raw_responses.csv,score_out_of_range
+R2035,2024-11-25 07:35:04, Checkout ,2.0,Web,GE,returning,99.0,5.0,raw_responses.csv,score_out_of_range
+R1496,2024-02-02 18:41:53, Checkout ,1.3,,AM,returning ,5.0,6.0,raw_responses.csv,score_out_of_range
+R1615,2024-02-11 04:06:50, Payments,1.3,Android,RU,New,1.0,6.0,raw_responses.csv,score_out_of_range
+R1858,2024-06-24 08:06:38, search,2.1,,,New,4.0,99.0,raw_responses.csv,score_out_of_range
+R2216,2024-01-25 17:17:11,profile,2.0,Web,AM,new,3.0,-1.0,raw_responses.csv,score_out_of_range
+R2211,2024-04-13 20:55:25,Payments,1.2,Android,BY,returning,0.0,3.0,raw_responses.csv,score_out_of_range
+R1743,2025-03-22 20:54:50,onboarding,2.1,iOS,BY,,0.0,2.0,raw_responses.csv,score_out_of_range
+R2021,2025-01-01 05:15:41,checkout,1.3,Web,KZ,returning ,7.0,5.0,raw_responses.csv,score_out_of_range
+R1642,2025-05-10 11:18:49,Onboarding,2.0,Android,BY,power,3.0,99.0,raw_responses.csv,score_out_of_range
+R1463,2025-01-25 06:09:51,checkout,2.0,web,ru,new,4.0,0.0,raw_responses.csv,score_out_of_range
+R1045,2024-01-26 01:15:30,Onboarding,2.0,web,AM,,3.0,7.0,raw_responses.csv,score_out_of_range
+R1612,2025-05-24 19:51:39,onboarding,1.2,iOS,ru,returning,3.0,6.0,raw_responses.csv,score_out_of_range
+R1105,2024-03-05 20:52:29,Payment,2.0,,AM,new,3.0,0.0,raw_responses.csv,score_out_of_range
+R1448,2024-10-09 12:22:42,ONBOARDING,1.2,web,GE,returning,4.0,6.0,raw_responses.csv,score_out_of_range
+R2428,2024-06-12 06:48:38, search,2.0,Web,KZ,power,7.0,2.0,raw_responses.csv,score_out_of_range
+R2276,2024-10-10 14:28:56,onboarding,1.2,,BY,new,7.0,2.0,raw_responses.csv,score_out_of_range
+R1509,2025-05-29 22:14:09,Checkout,2.0,,,New,6.0,3.0,raw_responses.csv,score_out_of_range
+R1828,2024-08-23 18:02:29,Onboardng,1.2,web,AM,New,3.0,99.0,raw_responses.csv,score_out_of_range
+R2483,2024-04-08 23:43:27,search,1.2,iOS,,returning ,99.0,3.0,raw_responses.csv,score_out_of_range
+R2357,2025-02-27 12:17:53,search,2.1,web,BY,returning ,3.0,6.0,raw_responses.csv,score_out_of_range
+R1313,2024-12-05 03:02:29,Profile,1.3,Android,GE,New,5.0,99.0,raw_responses.csv,score_out_of_range
+R1218,2025-04-02 19:43:45,Onboarding,1.3,Android,,new,99.0,5.0,raw_responses.csv,score_out_of_range
+R1332,2024-07-29 06:26:44,Onboardng,2.1,,BY,power,-1.0,3.0,raw_responses.csv,score_out_of_range
+R1985,2024-11-12 06:35:12,Onboarding,1.2,Android,BY,new,-1.0,4.0,raw_responses.csv,score_out_of_range
+R2110,2024-05-25 01:15:44, Payments,1.3,,ru,New,4.0,0.0,raw_responses.csv,score_out_of_range
+R1672,2024-12-29 12:27:13,onboarding,2.1,web,RU,,-1.0,3.0,raw_responses.csv,score_out_of_range
+R1303,2024-01-10 10:00:48, Checkout ,1.3,,,power,3.0,-1.0,raw_responses.csv,score_out_of_range
+R2160,2024-11-05 08:29:12,Search,2.0,Web,,returning ,2.0,99.0,raw_responses.csv,score_out_of_range
+R1135,2025-03-28 20:19:50, search,2.0,ANDROID,RU,power,3.0,-1.0,raw_responses.csv,score_out_of_range
